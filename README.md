@@ -1,0 +1,1 @@
+# safadometro.php
